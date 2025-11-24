@@ -1,0 +1,17 @@
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\bin\Debug\net8.0\BlazingPizza.ComponentsLibrary.staticwebassets.runtime.json
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\bin\Debug\net8.0\BlazingPizza.ComponentsLibrary.staticwebassets.endpoints.json
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\bin\Debug\net8.0\BlazingPizza.Shared.deps.json
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\bin\Debug\net8.0\BlazingPizza.Shared.dll
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\bin\Debug\net8.0\BlazingPizza.Shared.pdb
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\bin\Debug\net8.0\BlazingPizza.ComponentsLibrary.dll
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\bin\Debug\net8.0\BlazingPizza.ComponentsLibrary.pdb
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\obj\Debug\net8.0\BlazingPizza.Shared.csproj.AssemblyReference.cache
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\obj\Debug\net8.0\BlazingPizza.Shared.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\obj\Debug\net8.0\BlazingPizza.Shared.AssemblyInfoInputs.cache
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\obj\Debug\net8.0\BlazingPizza.Shared.AssemblyInfo.cs
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\obj\Debug\net8.0\BlazingPizza.Shared.csproj.CoreCompileInputs.cache
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\obj\Debug\net8.0\BlazingP.D86C6CFB.Up2Date
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\obj\Debug\net8.0\BlazingPizza.Shared.dll
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\obj\Debug\net8.0\refint\BlazingPizza.Shared.dll
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\obj\Debug\net8.0\BlazingPizza.Shared.pdb
+C:\Users\ziuva\Desktop\blazor-workshop-ITM-main\BlazingPizza.Shared\obj\Debug\net8.0\ref\BlazingPizza.Shared.dll
